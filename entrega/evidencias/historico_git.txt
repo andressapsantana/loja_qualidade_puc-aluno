@@ -1,0 +1,6 @@
+8ce91b2|2026-12-14T23:20:25Z|Andressa Santana|docs(entrega): conclui decisao de release e reflexao etica
+c100f08|2026-12-14T23:20:25Z|Andressa Santana|docs(entrega): registra cobertura e avaliacao do quality gate
+6b070b2|2026-12-14T23:20:25Z|Andressa Santana|test(ia): adiciona casos complementares e revisao humana
+f49d067|2026-12-14T23:20:25Z|Andressa Santana|docs(entrega): documenta modelo de risco e escores
+642a207|2026-12-14T23:20:11Z|Andressa Santana|docs(entrega): identifica e consolida dados e indicadores
+3d5bbbd|2026-12-04T16:18:10-03:00|rodrigosantos|Laboratorio Loja Qualidade PUC - base do Projeto Final (fonte 8a67d47)
