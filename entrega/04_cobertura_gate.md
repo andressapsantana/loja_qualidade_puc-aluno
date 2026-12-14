@@ -8,21 +8,21 @@ O Quality Gate avalia critérios objetivos de qualidade (cobertura mínima de c�
 
 ### CAND-A
 
-- Execução completa: RUN-df659eed703b44c89db9448b0caea897 · Cobertura: `84,42%` (10/10 testes obrigatórios aprovados e 5 correções verificadas)
-- Avaliação do Gate e estado final: GATE-9be3c9970bc3486f94c71a53fbbe7dcb — **APROVADO**
-- Regras determinantes e por quê: cobertura de `84,42%`, `10/10` testes obrigatórios aprovados e escore de risco `0,091647` (< `0,80`), atendendo aos critérios do Gate.
+Execução completa: RUN-df659eed703b44c89db9448b0caea897 · Cobertura: `84,42%` (10/10 testes obrigatórios aprovados e 5 correções verificadas).
+Avaliação do Gate e estado final: GATE-9be3c9970bc3486f94c71a53fbbe7dcb — **APROVADO**.
+Regras determinantes e por quê: cobertura de `84,42%`, `10/10` testes obrigatórios aprovados e escore de risco `0,091647` (< `0,80`), atendendo aos critérios do Gate.
 
 ### CAND-B
 
-- Execução completa: RUN-1ea1b86e37ce4a68ae64edd13a5e65b6 · Cobertura: `78,89%`
-- Avaliação do Gate e estado final: GATE-c933df2e9bb54355a71f67a6f68e289f — **BLOQUEADO**
-- Regras determinantes e por quê: falhas em testes obrigatórios ligadas ao defeito `BUG-003`, cobertura de `78,89%` e escore de risco `0,978231` (>= `0,80`), impedindo a aprovação.
+Execução completa: RUN-1ea1b86e37ce4a68ae64edd13a5e65b6 · Cobertura: `78,89%`.
+Avaliação do Gate e estado final: GATE-c933df2e9bb54355a71f67a6f68e289f — **BLOQUEADO**.
+Regras determinantes e por quê: falhas em testes obrigatórios ligadas ao defeito `BUG-003`, cobertura de `78,89%` e escore de risco `0,978231` (>= `0,80`), impedindo a aprovação.
 
 ### CAND-C
 
-- Execução completa: RUN-90f0b5d9686248898bee2d9c118a4fe · Cobertura: `84,42%` (10/10 testes obrigatórios aprovados)
-- Avaliação do Gate e estado final: GATE-5470997ad96a4efdb3a3034354a78792 — **BLOQUEADO**
-- Regras determinantes e por quê: apesar da cobertura `84,42%` e dos testes obrigatórios aprovados em RUN-90f0b5d9686248898bee2d9c118a4fe, o escore de risco em `checkout` chegou a `0,999724` (>= `0,80`), acionando o bloqueio do Gate.
+Execução completa: RUN-90f0b5d9686248898bee2d9c118a4fe · Cobertura: `84,42%` (10/10 testes obrigatórios aprovados).
+Avaliação do Gate e estado final: GATE-5470997ad96a4efdb3a3034354a78792 — **BLOQUEADO**.
+Regras determinantes e por quê: apesar da cobertura `84,42%` e dos testes obrigatórios aprovados em RUN-90f0b5d9686248898bee2d9c118a4fe, o escore de risco em `checkout` chegou a `0,999724` (>= `0,80`), acionando o bloqueio do Gate.
 
 ## Cobertura: o que o número diz e o que não diz
 
