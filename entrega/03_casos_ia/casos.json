@@ -6,13 +6,12 @@
       "requirement_id": "REQ-PED-001",
       "scenario_type": "boundary",
       "operation": "checkout",
-      "description": "Valida a reserva/baixa de estoque quando a quantidade solicitada iguala exatamente o saldo disponível do SKU no pedido, sem ultrapassar o limite.",
+      "description": "Valida o pedido quando a quantidade solicitada iguala exatamente o estoque disponivel do item.",
       "inputs": {
-        "sku": "SKU-CAFE",
-        "available_stock": 5,
+        "stock": 5,
         "quantity": 5,
         "unit_price_cents": 10000,
-        "payment_approved": true
+        "payment_action": "aprovar"
       },
       "expected": {
         "allowed": true,
@@ -23,18 +22,22 @@
     {
       "identifier": "TC-CUP-REQ-CUP-001-TETO",
       "requirement_id": "REQ-CUP-001",
-      "scenario_type": "risk",
+      "scenario_type": "relevant_risk",
       "operation": "calculate_cart",
-      "description": "Valida a aplicação de desconto percentual de 20% com teto máximo de 5000 centavos em carrinho de 30000 centavos sem exceder o teto da regra.",
+      "description": "Valida o calculo de carrinho com cupom PUC20 e itens em centavos respeitando o teto de desconto.",
       "inputs": {
-        "subtotal_cents": 30000,
-        "coupon_code": "PUC20",
-        "discount_percent": 20,
-        "max_discount_cents": 5000
+        "items": [
+          {
+            "unit_price_cents": 15000,
+            "quantity": 2
+          }
+        ],
+        "coupon_code": "PUC20"
       },
       "expected": {
+        "subtotal_cents": 30000,
         "discount_cents": 5000,
-        "final_total_cents": 25000
+        "total_cents": 25000
       }
     }
   ]
