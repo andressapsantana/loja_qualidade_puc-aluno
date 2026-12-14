@@ -1,3 +1,5 @@
+d037f61|2026-12-14T23:22:22Z|Andressa Santana|fix(entrega): remove campos extras em casos.json e formata secao CAND-C
+ac48f38|2026-12-14T23:21:34Z|Andressa Santana|chore(entrega): atualiza historico apos ajustes finais
 7a3bca0|2026-12-14T23:21:34Z|Andressa Santana|fix(entrega): ajusta schema de casos.json e identificadores RUN/GATE no CAND-C
 501f53e|2026-12-14T23:20:34Z|Andressa Santana|chore(entrega): atualiza historico git incremental
 1e6db16|2026-12-14T23:20:25Z|Andressa Santana|chore(entrega): atualiza historico git incremental
