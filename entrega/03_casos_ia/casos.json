@@ -5,10 +5,11 @@
       "identifier": "TC-EST-REQ-PED-001-EXATO",
       "requirement_id": "REQ-PED-001",
       "module": "estoque",
+      "scenario_type": "boundary",
       "type": "boundary",
       "operation": "checkout",
       "description": "Valida a reserva/baixa de estoque quando a quantidade solicitada iguala exatamente o saldo disponível do SKU no pedido, sem ultrapassar o limite.",
-      "input": {
+      "inputs": {
         "sku": "SKU-CAFE",
         "available_stock": 5,
         "quantity": 5,
@@ -25,10 +26,11 @@
       "identifier": "TC-CUP-REQ-CUP-001-TETO",
       "requirement_id": "REQ-CUP-001",
       "module": "estoque",
+      "scenario_type": "risk",
       "type": "risk",
       "operation": "calculate_cart",
       "description": "Valida a aplicação de desconto percentual de 20% com teto máximo de 5000 centavos em carrinho de 30000 centavos sem exceder o teto da regra.",
-      "input": {
+      "inputs": {
         "subtotal_cents": 30000,
         "coupon_code": "PUC20",
         "discount_percent": 20,
