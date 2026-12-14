@@ -1,0 +1,5 @@
+Gere 2 casos de teste complementares no formato JSON (schema_version "1.0") para a aplicação Loja Qualidade, cobrindo os requisitos REQ-PED-001 e REQ-CUP-001 no contexto do módulo estoque (semente 20260615, valores monetários em centavos e quantidades inteiras):
+1) Um caso de fronteira/exceção/regressão (ex.: quantidade exata igual ao saldo de estoque disponível).
+2) Um caso focado em risco (ex.: aplicação de desconto percentual com teto máximo em centavos).
+
+Retorne apenas o JSON válido no schema 1.0 com os campos identifier, requirement_id, module, type, operation, description, input e expected.
