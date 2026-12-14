@@ -1,3 +1,5 @@
+7a3bca0|2026-12-14T23:21:34Z|Andressa Santana|fix(entrega): ajusta schema de casos.json e identificadores RUN/GATE no CAND-C
+501f53e|2026-12-14T23:20:34Z|Andressa Santana|chore(entrega): atualiza historico git incremental
 1e6db16|2026-12-14T23:20:25Z|Andressa Santana|chore(entrega): atualiza historico git incremental
 8ce91b2|2026-12-14T23:20:25Z|Andressa Santana|docs(entrega): conclui decisao de release e reflexao etica
 c100f08|2026-12-14T23:20:25Z|Andressa Santana|docs(entrega): registra cobertura e avaliacao do quality gate
