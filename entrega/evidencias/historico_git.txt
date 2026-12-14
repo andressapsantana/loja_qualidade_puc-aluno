@@ -1,3 +1,5 @@
+bcd4478|2026-12-14T23:24:31Z|Andressa Santana|fix(entrega): usa entradas permitidas em casos.json e IDs exatos no CAND-C
+59988e9|2026-12-14T23:22:22Z|Andressa Santana|chore(entrega): atualiza historico final
 d037f61|2026-12-14T23:22:22Z|Andressa Santana|fix(entrega): remove campos extras em casos.json e formata secao CAND-C
 ac48f38|2026-12-14T23:21:34Z|Andressa Santana|chore(entrega): atualiza historico apos ajustes finais
 7a3bca0|2026-12-14T23:21:34Z|Andressa Santana|fix(entrega): ajusta schema de casos.json e identificadores RUN/GATE no CAND-C
